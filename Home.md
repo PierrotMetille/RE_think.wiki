@@ -12,7 +12,8 @@ In this wiki we are going to show the basic choice and convention we have made.
 - **Dart** but with the UI SDK **Flutter**
 
 ### API
-We want to use the Instagram Graph API.
+We want to use the **Instagram Graph API**.
 
 ### Link
 - [MVC for flutter](https://pub.dev/packages/mvc_pattern)
+- [Packages Dart](https://pub.dev)
