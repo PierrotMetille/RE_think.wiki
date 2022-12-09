@@ -11,9 +11,5 @@ In this wiki we are going to show the basic choice and convention we have made.
 #### Language
 - **Dart** but with the UI SDK **Flutter**
 
-#### Package
-All plugin are downloaded [here](https://pub.dev/)
-- 
-
 ### API
 We want to use the Instagram Graph API.
