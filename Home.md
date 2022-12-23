@@ -18,7 +18,7 @@ In our progect we use the SDK Flutter, this add a lot of useful feature (Like Wi
 
 ### API
 We want to use the **Instagram Graph API**.\
-Facebook give us all the useful tools for their API
+Facebook give us all the useful tools for their API (and we are familiar with Instagram).
 
 ### Link
 - [MVC for flutter](https://pub.dev/packages/mvc_pattern)
