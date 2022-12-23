@@ -4,7 +4,7 @@ In this wiki we are going to show the basic choice and convention we have made.
 *link for install are in the readme*
 
 ### Programming
-One of the main raison of our choice is that is google recommandation, all the program work together and make thing easy.
+One of the main reason of our choice is that is google recommendation, all the program work together and make thing easy.
 
 #### Developement environment
 - **Androide Studio**.\
@@ -13,11 +13,11 @@ We can emulate a androide phone directly on our ide, making dev and test easier.
 #### Language
 - **Dart** but with the UI SDK **Flutter**\
 Dart is extremely popular in the mobile dev world, it's easy to find what you want. 
-In our progect we use the SDK Flutter, this add a lot of useful feature (Like Widgets). 
+In our project we use the SDK Flutter, this add a lot of useful feature (Like Widgets). 
 ##
 ### Github
-#### Branch strategie
-A developp branch was created (clone to main) and when we need to add a new feature, we crate a branch feature, then when the feature is working and cleen we merge the feature to the developp, when multiple feature work together and all is clean, we can merge devlopp to main
+#### Branch strategies
+A develop branch was created (clone to main) and when we need to add a new feature, we crate a branch feature, then when the feature is working and clean we merge the feature to the develop, when multiple feature work together and all is clean, we can merge develop to main.
 ##
 ### API
 We want to use the **Instagram Graph API**.\
