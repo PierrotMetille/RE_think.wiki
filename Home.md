@@ -17,3 +17,4 @@ We want to use the **Instagram Graph API**.
 ### Link
 - [MVC for flutter](https://pub.dev/packages/mvc_pattern)
 - [How to use package](https://dart.dev/guides/packages)
+- [How to compile dart](https://dart.dev/tools/dart-compile)
