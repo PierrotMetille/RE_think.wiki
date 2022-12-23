@@ -21,7 +21,7 @@ We are using UpperCamelCase for Name class names, types and extensions and Lower
 ##
 ### Github
 #### Branch strategies
-A develop branch was created (clone to main) and when we need to add a new feature, we crate a branch feature, then when the feature is working and clean we merge the feature to the develop, when multiple feature work together and all is clean, we can merge develop to main.
+A develop branch was created (clone to main) and when we need to add a new feature, we create a branch feature, then when the feature is working and clean we merge the feature to the develop, when multiple feature work together and all is clean, we can merge develop to main.
 ##
 ### API
 We want to use the **Instagram Graph API**.\
